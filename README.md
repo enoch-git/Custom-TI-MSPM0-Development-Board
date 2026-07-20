@@ -1,4 +1,4 @@
-# ⚡ Custom TI MSPM0 Development Board
+# Custom TI MSPM0 Development Board
 
 ![Project Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)
 ![EDA Tool](https://img.shields.io/badge/KiCad-8.0%2B-blue?style=for-the-badge&logo=kicad)
@@ -16,15 +16,13 @@
 
 | 2-Layer PCB Routing | 3D Board Render |
 | :---: | :---: |
-| /CS.png <br> `![KiCad PCB Layout](docs/images/kicad_layout.png)` | /CS@.png <br> `![KiCad 3D Render](docs/images/kicad_3d_render.png)` |
+| ![KiCad PCB Layout](CS.png) <br> `![KiCad PCB Layout](docs/images/kicad_layout.png)` | ![KiCad 3D Render](CS@.png) <br> `![KiCad 3D Render](docs/images/kicad_3d_render.png)` |
 
 ### Final Assembled Hardware
 *The fabricated bare-metal PCB featuring RoHS-compliant HASL Lead-Free surface finish and fully assembled surface-mount (SMD) components.*
 
 <!-- REPLACE THE LINE BELOW WITH A PHOTO OF YOUR PHYSICAL ASSEMBLED BOARD -->
-![Physical Assembled Board Placeholder](docs/images/physical_board_assembled.jpg)
 
----
 
 ## 🛠️ Hardware Architecture & Specifications
 
@@ -43,7 +41,7 @@ This development platform was designed from the ground up to solve common protot
 
 ---
 
-## 📐 System Design & Routing Strategy
+## System Design & Routing Strategy
 
 ### 1. Power Distribution Network (PDN)
 The board draws 5V VBUS directly from the modern **USB-C interface**. To ensure clean, low-noise power for the mixed-signal ARM MCU:
@@ -77,16 +75,3 @@ Provides direct serial communication between the MSPM0 MCU and the host PC:
 
 ---
 
-## 🗂️ Repository Structure
-
-```text
-├── docs/
-│   ├── images/               # Placeholders for README visual assets
-│   ├── schematics/           # Exported PDF schematics and block diagrams
-│   └── MSPM0G3507_Datasheet/ # Reference documentation
-├── gerbers/                  # Production-ready Gerber, Drill, BOM, and CPL files
-├── hardware/
-│   ├── Custom_Stm32_dev_board.kicad_pro  # Main KiCad Project File
-│   ├── Custom_Stm32_dev_board.kicad_sch  # Schematic File
-│   └── Custom_Stm32_dev_board.kicad_pcb  # PCB Layout File
-└── README.md                 # Project Documentation (This File)
